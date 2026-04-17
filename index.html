@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primos</title>
+</head>
+<body>
+
+  <h1>Numeros primos en un rango</h1>
+  <form onsubmit="primos(event)" method="get">
+
+  <div>
+    <label for="numero1">Ingrese el primer número</label>
+    <input type="text" id="numero1"name="numero1">
+  </div>
+
+  <div>
+    <label for="numero2">Ingrese el segundo número</label>
+    <input type="text" id="numero2"name="numero2">
+  </div>
+
+  <div>
+    <button type="submit" >Mostrar números</button>
+  </div>
+</form>
+
+  
+  <p id="primos"></p>
+
+  <script src="js/funciones.js"></script>
+</body>
+</html>
